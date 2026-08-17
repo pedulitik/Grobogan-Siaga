@@ -1,0 +1,10 @@
+{
+  "name": "Grobogan Siaga",
+  "description": "Aplikasi pencarian fasilitas darurat kesehatan dan otomotif di Grobogan dengan navigasi peta real-time.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
